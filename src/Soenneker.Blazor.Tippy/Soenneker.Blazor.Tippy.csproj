@@ -49,7 +49,7 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.Asyncs.Initializers" Version="11.0.155" />
         <PackageReference Include="Soenneker.Blazor.Utils.ResourceLoader" Version="11.0.1912" />
-        <PackageReference Include="Soenneker.Lepton.Suite" Version="11.0.169" />
+        <PackageReference Include="Soenneker.Lepton.Suite" Version="11.0.170" />
     </ItemGroup>
     <ItemGroup>
         <InternalsVisibleTo Include="Soenneker.Blazor.Tippy.TrimSmoke" />
